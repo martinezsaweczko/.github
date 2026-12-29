@@ -9,6 +9,7 @@ I make databases behave, and I build bots that tell me when they don't.
 - 🗄️ **Databases are my thing.** MySQL replication, Couchbase clusters, the lot. If it stores data and can fail at 3 a.m., I have opinions about it.
 - 📈 **If it isn't monitored, it doesn't exist.** I collect Prometheus exporters the way other people collect sneakers.
 - 🤖 **I automate conversations.** WhatsApp, Telegram, Viber: if an app has a chat window, I have probably written a bot for it.
+- 🔭 **Everything I ship speaks OpenTelemetry.** Metrics, traces and logs, all landing in Grafana, with Tempo keeping the traces. If a request gets lost in my homelab, I can show you the exact span where it gave up.
 - 🏠 **My light bulbs run custom firmware.** Zigbee is a lifestyle, not a protocol.
 
 ## What my repos say about me
@@ -24,6 +25,7 @@ Most of my work lives in the [martinezsaweczko](https://github.com/martinezsawec
 | [proxysql-stale-connection-playground](https://github.com/martinezsaweczko/proxysql-stale-connection-playground), [prometheus-alertmanager-playground](https://github.com/martinezsaweczko/prometheus-alertmanager-playground) and [Ansible_MySQL](https://github.com/martinezsaweczko/Ansible_MySQL) | When a database misbehaves, I build it a lab so it can misbehave again under observation. |
 | [claudeai-api](https://github.com/martinezsaweczko/claudeai-api), [llm-business-finetune](https://github.com/martinezsaweczko/llm-business-finetune) and [secondbrain](https://github.com/martinezsaweczko/secondbrain) | I fine-tune LLMs on a CPU, which is a hobby for patient people. I also talk to my notes, and they answer. |
 | [family-ledger](https://github.com/martinezsaweczko/family-ledger) | The joint bank account has a dashboard. Romance is not dead, it's in MySQL. |
+| The OpenTelemetry imports in [whatsapp-golang](https://github.com/martinezsaweczko/whatsapp-golang), [claudeai-api](https://github.com/martinezsaweczko/claudeai-api), [telegram-download-golang](https://github.com/martinezsaweczko/telegram-download-golang) and [go-api-template](https://github.com/martinezsaweczko/go-api-template) | My WhatsApp bot has distributed tracing. It is one bot. I regret nothing. |
 | [go-api-template](https://github.com/martinezsaweczko/go-api-template) and [go-http-client](https://github.com/martinezsaweczko/go-http-client) | I got tired of writing the same Go service, so I wrote it one last time. |
 
 ## Preferences, as observed in the wild
@@ -41,6 +43,7 @@ Other strongly held beliefs:
 - An alert that nobody reads is a log line with ambitions.
 - A manual task done twice is a bot waiting to be written.
 - Replication lag is a feeling as much as a metric.
+- Three pillars of observability, and I want all three: metrics tell me something is wrong, traces tell me where, logs tell me it was my fault.
 - The best notification channel is the one you already have open, which is why my servers message me on WhatsApp.
 
 ## Currently
